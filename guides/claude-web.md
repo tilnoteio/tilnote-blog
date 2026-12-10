@@ -21,8 +21,6 @@ claude.ai에 Tilnote Blog 플러그인을 넣고 내 틸노트 계정과 연결�
 claude.ai 왼쪽 메뉴에서 **사용자 지정** → 위쪽의 **플러그인** 탭 → 오른쪽 위 **+ 추가** →
 **마켓플레이스 추가**를 누릅니다.
 
-![사용자 지정 → 플러그인 → 추가 → 마켓플레이스 추가](images/claude-web/01-add-marketplace-menu.png)
-
 ### 2. 저장소 주소 넣고 동기화
 
 URL 칸에 아래 주소를 넣고 목록에 뜨는 **tilnote-blog**(tilnoteio)를 고른 뒤 **동기화**를 누릅니다.
@@ -31,8 +29,6 @@ URL 칸에 아래 주소를 넣고 목록에 뜨는 **tilnote-blog**(tilnoteio)�
 tilnoteio/tilnote-blog
 ```
 
-![URL 칸에 tilnoteio/tilnote-blog를 넣은 마켓플레이스 추가 창](images/claude-web/02-add-marketplace-dialog.png)
-
 > 동기화 뒤 오른쪽 아래에 "자동으로 동기화하려면 Claude GitHub 앱에 액세스 권한을 부여하라"는 안내가
 > 뜰 수 있습니다. 설치와 연결에는 필요 없으니 닫아도 됩니다.
 
@@ -40,12 +36,8 @@ tilnoteio/tilnote-blog
 
 플러그인 목록에 **Tilnote Blog**가 생깁니다. 오른쪽의 **추가**를 누릅니다.
 
-![플러그인 목록의 Tilnote Blog와 추가 버튼](images/claude-web/03-plugin-in-list.png)
-
 "Tilnote Blog이(가) 설치되어 사용할 수 있습니다"가 뜨고 플러그인 화면이 열립니다. 오른쪽 위
 스위치가 켜져 있고 **Skills · 8**이 보이면 설치된 것입니다.
-
-![설치된 Tilnote Blog 플러그인 화면](images/claude-web/04-plugin-installed.png)
 
 ---
 
@@ -63,8 +55,6 @@ tilnoteio/tilnote-blog
 **추가되지 않음**으로 나오면 **추가**를 먼저 누른 뒤 연결합니다. Team·Enterprise 요금제에서는
 조직의 Owner가 추가해 줘야 할 수 있습니다.
 
-![커넥터 탭의 틸노트 연결되지 않음과 연결 버튼](images/claude-web/05-connector-not-connected.png)
-
 > **사용자 지정 → 커넥터** 목록에도 같은 **틸노트**가 있습니다. 거기서 연결을 눌러도 똑같습니다.
 > 단, **추가 → 사용자 지정 커넥터**로 주소(`https://tilnote.io/mcp`)를 직접 넣어 새로 만들지는 마세요.
 > 연결이 두 개가 되어 틸노트 도구가 두 벌로 보입니다.
@@ -76,8 +66,6 @@ tilnoteio/tilnote-blog
 
 **연결 계정**이 내가 쓰려는 틸노트 계정인지 확인하고 **허용**을 누릅니다.
 
-![Claude와 Tilnote 연결 동의 화면](images/claude-web/06-tilnote-consent.png)
-
 - 틸노트 비밀번호는 Claude에 넘어가지 않습니다.
 - 글은 비공개 노트로 저장되고, 내가 "올려줘"라고 할 때만 블로그에 공개됩니다.
 
@@ -85,8 +73,6 @@ tilnoteio/tilnote-blog
 
 claude.ai로 돌아오면 "틸노트에 연결되었습니다"가 뜨고, 커넥터 탭이 **틸노트 · 연결됨**으로
 바뀝니다.
-
-![커넥터 탭의 틸노트 연결됨](images/claude-web/07-connector-connected.png)
 
 ---
 
@@ -100,8 +86,6 @@ claude.ai로 돌아오면 "틸노트에 연결되었습니다"가 뜨고, 커넥
 
 내 계정 상태(올린 글 수, 문체 메모·뉴스 토픽이 있는지, 책)를 읽고, 할 수 있는 일과 첫 걸음 하나를
 권하면 연결이 끝난 것입니다. 이 질문에는 아무것도 저장하지 않습니다.
-
-![처음인데 뭐부터 해? 에 대한 답 - 계정 상태와 할 수 있는 일](images/claude-web/08-first-chat.png)
 
 "틸노트가 아직 연결 안 돼 있어"라고 답하면 ②로 돌아가 커넥터 탭이 **연결됨**인지 확인하세요.
 
