@@ -328,8 +328,8 @@ rewrite it. The three lines come from the chapter's own sections, not from its p
 https://tilnote.io/home?pages=…
 
 - 작업 폴더·스테이징·저장소 세 곳
-- git add -p로 골라 담기
-- git status 읽는 법
+- 바꾼 것 중 일부만 골라 담기
+- 지금 상태를 읽는 법
 
 다음 3장 "브랜치는 이름표일 뿐이다"는 아직 안 썼어요. "다음"이라고 하시면 써요.
 ```

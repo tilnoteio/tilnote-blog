@@ -72,7 +72,7 @@ When they say they are done ("올렸어", "다 올렸어요", "done", "uploaded 
    a photo where the post talks about that thing. Several pictures of one step go
    together.
 3. Put each in its own line with `alt` text filled in: what the picture shows, in the
-   user's language, specific enough to stand in for it ("터미널에서 ollama run 을 실행한
+   user's language, specific enough to stand in for it ("터미널에서 모델을 처음 돌린
    화면 - 초당 토큰 수가 보인다"). Only what you can see or they told you - never a
    result, number or place you can't read off it.
 4. A caption line under a picture only when the reader needs it (which step, what to
