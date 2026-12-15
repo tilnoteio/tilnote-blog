@@ -20,10 +20,11 @@ text.
 ## Draw it
 
 A 1200×630 SVG, rendered with
-`create_image_from_svg({ svg, alt, pageId, maxWidth: 1200 })`:
+`create_image_from_svg({ svg, alt, pageId, maxWidth: 1200 })`.
+The root `svg` element carries the standard SVG namespace (`xmlns`) along with the width, height and viewBox below.
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<svg width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#F6F4EF"/>
   <rect x="560" y="150" width="80" height="10" fill="#2F5BDA"/>
   <g font-family="Pretendard, Noto Sans CJK KR, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
@@ -62,7 +63,7 @@ A 1200×630 SVG, rendered with
   If `내 문체 메모` or the user names a colour, use it for the bar.
 - **Not accepted by the renderer:** `<style>` or `style="..."`, `<image>`, `<use>`,
   `<foreignObject>`, `url(...)` to anything outside the file, web fonts. Emoji can
-  come out as empty boxes - leave them out. Escape `&` as `&amp;` and `<` as `&lt;`.
+  come out as empty boxes - leave them out. Write an ampersand or a less-than sign in text as its XML entity.
 - No photos, logos or AI-drawn pictures - the post's own words on a plain background.
 - `alt` says what the cover reads, in the user's language: "맥북 에어 8GB로 로컬 LLM
   돌리기 - 글 표지".

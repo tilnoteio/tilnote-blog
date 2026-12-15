@@ -64,7 +64,7 @@ If one of these is worth a post, tell me its number. To keep one for later, say 
 ```
 
 The rest of these lines in English: `Follow-up: ...` for a story with something new,
-`Follow-up to [<title>](https://tilnote.io/pages/<pageId>)` for an item that continues
+`Follow-up to [<title>](<publicUrl>)` for an item that continues
 a published post, "(it's been 12 days since the last run, so this covers the last 7
 days)" for a capped window.
 
@@ -75,7 +75,7 @@ days)" for a capped window.
   the next), so "3번" always means one item.
 - **제목** in your own short words, in the briefing's language, when the original is
   long or in another language; the link goes to the page you opened.
-- **출처:** the outlet or site ("ollama.com", "가상일보"). For a primary source, the
+- **출처:** the outlet or site ("Ollama 공식 사이트", "가상일보"). For a primary source, the
   organisation ("Ollama 공식 블로그").
 - **Date:** when it was published, in the note's time zone, as "10월 30일" ("Oct 30" in
   English) - a date you saw on the page you opened, never the search snippet's or the
@@ -88,7 +88,7 @@ days)" for a capped window.
   팀 회의록에 붙이면 뭐가 줄어들까?", not "AI의 미래는?".
 - **내 노트** (only sometimes): when the item continues one of the user's `[글 아이디어]`
   notes, `내 노트: [글 아이디어] <제목> (링크)`; when it continues a published post,
-  `지난 글 [<제목>](https://tilnote.io/pages/<pageId>)의 후속`. One line, no more.
+  `지난 글 [<제목>](<publicUrl>)의 후속`. One line, no more.
 - **A topic added since the last run** (SKILL.md, research step 3) gets one line
   right under its heading, before its items: "(새로 추가한 토픽이라 최근 2일 소식을
   봤어요)" ("(New topic, so this covers the last 2 days)" in English).
@@ -108,7 +108,7 @@ days)" for a capped window.
 - **Links only to pages you actually opened.** A search result you didn't open is not a
   source. A home page or a list page doesn't stand in for a specific story.
 - **Only dated pages are news.** A page that shows no publish date - docs, a product
-  page, a README, a page with only a 수정일/updated date - can't carry an item. Find a
+  page, a repository front page, a page with only a 수정일/updated date - can't carry an item. Find a
   dated source for the same change (release notes, a changelog entry, an announcement
   post, a dated news report) and cite that, or leave the item out. An updated date
   alone doesn't make an old page new.
@@ -165,7 +165,7 @@ With `결과 저장: 저장 안 함`, save nothing and leave the link line out.
 >
 > ### AI 에이전트
 >
-> 1. **MCP 원격 서버 인증 방식 정리** ([링크](https://...)) · MCP 공식 블로그 · 10월 30일
+> 1. **MCP 원격 서버 인증 방식 정리** ([링크](<URL>)) · MCP 공식 블로그 · 10월 30일
 >    - 무슨 일: MCP 사양 문서에 원격 서버에 붙을 때 쓰는 인증 절차가 정리됐어요.
 >    - 왜 볼 만한지: 회사 위키 같은 사내 도구를 붙일 때 바로 걸리는 부분이에요.
 >    - 글 아이디어: 우리 팀 도구 중에 MCP로 먼저 붙여 볼 만한 건 뭘까?
@@ -174,6 +174,6 @@ With `결과 저장: 저장 안 함`, save nothing and leave the link line out.
 >
 > 새 소식 없음
 >
-> 틸노트에 저장했어요: [뉴스] 2026-10-31 브리핑 (https://tilnote.io/home?pages=...)
+> 틸노트에 저장했어요: [뉴스] 2026-10-31 브리핑 (<url>)
 >
 > 글로 써 볼 소식이 있으면 번호로 알려 주세요. 나중에 쓰려면 '3번 글 아이디어로 저장'이라고 하시면 돼요.

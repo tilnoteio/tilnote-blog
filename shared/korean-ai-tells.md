@@ -3,16 +3,21 @@
 Readers spot these within a paragraph, and once they do they stop trusting the rest -
 including the parts the writer wrote.
 
-When polishing, every sentence is the writer's, and rewriting these phrases in it is
-the job. Use this list at the level the user asked for (SKILL.md, "How far to go"):
-for "맞춤법 봐줘" fix spelling and spacing only; for "다듬어줘", "AI 티 안 나게" and
-above, including the upgrade, rewrite these phrases - keeping the writer's meaning,
-facts and voice (their endings, their plain words), and adding nothing they didn't
-say. Sentences you add in an upgrade stay clear of them too.
+How far to apply it depends on the skill:
 
-`내 문체 메모` wins over this list: a phrase it lists as the writer's own (자주 쓰는
-표현) is never changed. A phrase merely appearing in the pasted text is not evidence
-that the writer chose it - an AI draft they pasted has these too.
+- **Drafting a post** (write-post): avoid these. The writer's own sentences are never
+  "fixed" toward or away from anything here except spelling.
+- **Polishing a post** (upgrade-post): at the level the user asked for (its "How far to
+  go"). For "맞춤법 봐줘", spelling and spacing only; for "다듬어줘", "AI 티 안 나게" and
+  above, rewrite these phrases, keeping the writer's meaning, facts and voice and adding
+  nothing they didn't say.
+- **A book chapter** (make-book): the same fixes in the book's voice - the 목차 노트's
+  말투, no first person, no experience nobody gave you; an empty sentence is cut, not
+  asked about.
+
+`내 문체 메모` (or the 목차 노트's 말투) wins over this list: a phrase it lists as the writer's own
+is never changed. A phrase merely appearing in pasted text is not evidence that the
+writer chose it - an AI draft they pasted has these too.
 
 ## Openings and closings
 
@@ -91,7 +96,8 @@ sentence endings: the examples use whichever ending the surrounding text used.
 
 ## What to do instead
 
-Keep the endings and level of detail of the surrounding text: their sentence endings
-(존댓말 or 반말, "~했다" or "~했어요"), their plain words, their jokes if they made
-any. A sentence the writer actually wrote, lightly cleaned, beats a polished sentence
-they never would have written.
+Write as the writer talks or writes: their sentence endings (존댓말 or 반말, "~했다" or
+"~했어요"), their plain words, their level of detail, their jokes if they made any. A
+sentence the writer actually said, lightly cleaned, beats a polished sentence they
+never would have said. A chapter is in the book's voice instead: plain sentences and
+examples from the running example.

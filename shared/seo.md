@@ -63,17 +63,16 @@ Up to five, the words people type (`로컬LLM`, `Ollama`, `맥북에어`), not f
 ## Links
 
 - **Internal:** 1-3 related published posts by the same writer, where they help the
-  reader. Address: the note's `publicUrl` from the tools only
-  (`https://tilnote.io/pages/<pageId>`) - skip one whose `publicUrl` is null (a paid
-  book's chapter). Never `https://tilnote.io/home?pages=...` - that is the private
+  reader. Address: the note's `publicUrl` from the tools only - skip one whose `publicUrl` is null (a paid
+  book's chapter). Never its `url` - that is the private
   editor address. Link text says what is there ("[설치 과정은 이전 글에
-  정리](https://tilnote.io/pages/...)").
+  정리](<publicUrl>)").
 - **External:** pages you opened, primary sources first (official docs, release
   notes, the announcement itself), with link text that names them ("[Ollama 설치
   문서](...)"), not "여기". A source you cite in a post you write is a footnote -
   `[^1]` in the sentence, the page under `## 참고` (`## References` in English) at the end. A post the user wrote
   keeps its links as they are; a fact an upgrade corrects gets its source as in
-  [upgrade.md](upgrade.md).
+  upgrade-post's [upgrade.md](../skills/upgrade-post/references/upgrade.md).
 
 ## One diagram, only when it helps
 

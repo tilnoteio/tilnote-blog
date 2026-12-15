@@ -108,7 +108,7 @@ is what makes them want to keep going.
 they asked, everything they tried and what they saw, and every opinion they gave.
 These become the spine of the post. When you are working from an idea note, write
 each one into that note as it comes, not only at the end - see
-[idea-note.md](idea-note.md), "Keeping it up to date".
+[idea-note.md](../../../shared/idea-note.md), "Keeping it up to date".
 
 **When to suggest writing.** Once the writer has contributed at least one thing of
 their own - a question with its answer, a result from trying, or a view, here or
@@ -118,6 +118,6 @@ into a post?") Let them decide when, and write as soon as they ask ("이제 써�
 
 **If they stop part-way** ("오늘은 여기까지", "주말에 해 볼게"), save what you have as a
 private idea note so a new conversation can pick it up - or, when you are working
-from one, update its "어디까지 했나" - see [idea-note.md](idea-note.md). Tell them how
+from one, update its "어디까지 했나" - see [idea-note.md](../../../shared/idea-note.md). Tell them how
 to resume: "다음에 '○○ 글 아이디어 이어서'라고 하시면 돼요." (In English: "Next time,
 just say 'continue my <topic> idea'.")

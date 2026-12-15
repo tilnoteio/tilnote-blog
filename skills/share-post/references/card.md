@@ -10,11 +10,12 @@ set large enough to read on a phone.
 - Shapes and text: `rect`, `line`, `path`, `circle`, `text`, `tspan`, `g`, gradients.
 - Presentation attributes for looks: `fill`, `font-family`, `font-size`,
   `font-weight`, `text-anchor`, `opacity`.
+- The root `svg` element carries the standard SVG namespace (`xmlns`).
 - **Not accepted:** `<style>` or `style="..."` (stripped), `<image>`, `<use>`,
   `<foreignObject>`, `url(...)` pointing outside the file, web fonts, `<!DOCTYPE>`.
   The SVG must be self-contained.
 - Emoji may render as empty boxes - leave them out.
-- Escape `&` as `&amp;` and `<` as `&lt;` inside text.
+- Write an ampersand or a less-than sign inside text as its XML entity.
 
 Call it with the size you drew at, so it isn't scaled:
 
@@ -47,7 +48,7 @@ SVG does not wrap text. Every line is its own `<tspan>` with its own `x` and `y`
 ## Template: 1080×1350 (Instagram)
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
   <rect width="1080" height="1350" fill="#F6F4EF"/>
   <g font-family="Pretendard, Noto Sans CJK KR, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
     <rect x="96" y="140" width="80" height="10" fill="#2F5BDA"/>
@@ -90,10 +91,10 @@ post doesn't say.
 For Facebook, LinkedIn or a blog cover when the user wants one. If they want it as the
 post's cover image, that is `publish_note` with the same `pageId` and the image URL as
 `thumbnailUrl` - only when they ask. (When this skill publishes a private post first,
-its cover is drawn as in [cover.md](cover.md), not from this card.)
+its cover is drawn as in [cover.md](../../../shared/cover.md), not from this card.)
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<svg width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#F6F4EF"/>
   <g font-family="Pretendard, Noto Sans CJK KR, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
     <rect x="80" y="96" width="64" height="8" fill="#2F5BDA"/>

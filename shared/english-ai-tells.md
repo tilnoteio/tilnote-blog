@@ -1,11 +1,10 @@
 # English that reads as AI-written
 
-The same idea as [korean-ai-tells.md](korean-ai-tells.md), for a chapter written in
+The same idea as [korean-ai-tells.md](korean-ai-tells.md), for text written in
 English. Readers spot these within a paragraph, and once they do they stop trusting the
-rest - including the parts the writer wrote. Avoid them when drafting; the writer's own
-sentences are never "fixed" toward or away from anything here except spelling.
-
-The contents note's Voice (말투) wins over this list.
+rest - including the parts the writer wrote. How far to apply the list per skill, and
+what wins over it, is in [korean-ai-tells.md](korean-ai-tells.md); for "proofread this"
+fix spelling, typos, punctuation and plain grammar slips only.
 
 ## Openings and closings
 
@@ -46,9 +45,6 @@ Each "after" keeps the facts that were already there and adds none. When a sente
 is empty - "a wide range of benefits" with nothing behind it - the fix is to cut it or
 to ask the writer what they meant, not to fill it with content of your own. Match the
 writer's register: contractions or none, "I" or "we", as the surrounding text does.
-The examples come from blog posts. In a chapter, make the same fixes in the book's
-voice ("What to do instead"): the contents note's voice, no first person, no experience
-nobody gave you, and an empty sentence is cut, not asked about.
 
 1. **Opening**
    - Before: In this post, we'll explore how to fix environment variable issues in Next.js.
@@ -91,7 +87,7 @@ nobody gave you, and an empty sentence is cut, not asked about.
 
 ## What to do instead
 
-Write in the contents note's Voice (말투), the way a good teacher explains to the
-reader it describes: plain sentences, and concrete examples from the running example.
-The chapter is in the book's own voice, not the user's - no first-person experience
-("when I tried it"), no stories or jokes nobody gave you.
+Write as the writer talks or writes: their register (casual or formal, contractions or
+none, "I" or "we"), their plain words, their level of detail, their jokes if they made
+any. A sentence the writer actually said, lightly cleaned, beats a polished sentence
+they never would have said. A chapter is in the book's voice instead.

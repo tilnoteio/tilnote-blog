@@ -72,8 +72,8 @@ before it left off.
 
 ## 참고한 자료
 
-- [페이지 제목](https://…) — 2026-10-12
-- [날짜가 없는 페이지 제목](https://…) — 확인 2026-11-01
+- [페이지 제목](<URL>) — 2026-10-12
+- [날짜가 없는 페이지 제목](<URL>) — 확인 2026-11-01
 ```
 
 - In a book whose 목차 노트 uses English labels: `## Recap` for `## 정리`, a closing
@@ -95,7 +95,7 @@ before it left off.
 - Leave `참고한 자료` out when you opened nothing. List only pages you opened, with
   their exact titles.
 - A published note of the user's can be linked where it helps, by its `publicUrl`:
-  "직접 정리해 두신 [도커 컴포즈 정리](https://tilnote.io/pages/…)에도 같은 내용이
+  "직접 정리해 두신 [도커 컴포즈 정리](<publicUrl>)에도 같은 내용이
   있어요." (In English: "Your own [Docker Compose notes](…) cover this too.")
   Only notes you opened. Never link a private note: once the book is
   published, readers can't open it but see its title.
@@ -110,8 +110,8 @@ before it left off.
   numbers or sources. A sentence without a source beats a made-up one.
 - Don't pad to reach a length. Don't end paragraphs with summary sentences.
 - Avoid what makes Korean read as machine-written:
-  [korean-ai-tells.md](korean-ai-tells.md) - for a book in English,
-  [english-ai-tells.md](english-ai-tells.md).
+  [korean-ai-tells.md](../../../shared/korean-ai-tells.md) - for a book in English,
+  [english-ai-tells.md](../../../shared/english-ai-tells.md).
 
 ## Save
 

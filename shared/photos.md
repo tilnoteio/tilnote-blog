@@ -32,7 +32,7 @@ computer still go through the link there.
 3. Give the link as it came, in one short message:
    > 이 링크에서 사진을 골라 올려 주세요(1시간 동안, 20장까지). PC에서는 끌어다 놓거나
    > 캡처를 붙여넣어도(Ctrl+V) 돼요. 다 올리면 여기서 "올렸어"라고 말씀해 주세요.
-   > https://tilnote.io/upload#...
+   > <업로드 링크>
 
    In English: "Pick your pictures and upload them at this link (open for an hour, up
    to 20). On a computer you can also drag them in or paste a screenshot (Ctrl+V).

@@ -1,15 +1,16 @@
 # The seven features, for questions about one
 
-When the user asks about one feature, answer in three or four lines: what it does,
-what it keeps in their Tilnote, one sentence to say. Use your own words in their
-language; the Korean below is what the features actually say and save (for an
-English-speaking user, the English sentences in SKILL.md's table and the English note
-names: `My writing style`, `My news topics`, `[News] ...`, `[Idea] ...`,
-`"<Book title>" contents`). Then ask whether to try it.
+Answer in three or four lines, in your own words: what it does, what it keeps in their
+Tilnote, one sentence to say. Then ask whether to try it. Everything lives in their own
+Tilnote as notes they can open, edit and delete, so any AI app with this plugin and
+Tilnote picks up where they stopped.
 
-Everything here lives in the user's own Tilnote account as notes they can open, edit
-and delete at tilnote.io. Because it lives there, any AI app with this plugin and
-Tilnote can pick up where they stopped.
+Sentences for a user who writes in English: "I'd like to write a blog post about X",
+"Remember my writing style", "Upgrade this post" (no post yet: "Polish this post"), "Turn
+this post into a Threads post", "What should I write next?", "Set up my news topics" (with
+topics: "Run my Tilnote news reader"), "Make me a book on X" (with a book: "Show me my
+books"), "Next chapter", "Continue my X idea". Note names: `My writing style`, `My news
+topics`, `[News] ...`, `[Idea] ...`, `"<Book title>" contents`.
 
 ## 함께 쓰기 (write-post)
 
@@ -98,6 +99,6 @@ Tilnote can pick up where they stopped.
 - On yes: a private book whose first page is the note `"<책 제목>" 목차`
   (`"<Book title>" contents` in English; each chapter's plan and status). A chapter is written when they pick it - from the
   table of contents or by name - and goes into the book at its place. They read it on
-  the book's page in Tilnote (the `/users/books/...` link). Publishing the book is
+  the book's page in Tilnote (the book link the tools return). Publishing the book is
   their call, on the web; the 목차 note stays private unless they tick it.
 - Say: "○○ 책 만들어줘", "내 책 보여줘", "3장 보여줘", "다음 장", "Git 책 이어서 읽자".

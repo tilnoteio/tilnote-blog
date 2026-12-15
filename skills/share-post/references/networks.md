@@ -5,16 +5,16 @@ these rules passes its check the first time.
 
 ## At a glance
 
-| Network | Length | Link | Share window | How Korean bloggers do it |
+| Network | Length | Link | Share window (from `get_share_kit`) | How Korean bloggers do it |
 |---|---|---|---|---|
-| Threads | 500 per post (emoji count as their UTF-8 bytes), one topic tag | A thread: end of the last post. One post: attached by the share window | `threads.com/intent/post?text=&url=` (a thread: post 1 only, no `url`) | A thread of 3-5 posts, link at the end |
-| X | Weighted 280 (Korean 2, link 23) → about 128 Korean or 250 English characters with the link | Attached by the share window | `x.com/intent/tweet?text=&url=` | One hook line + link |
-| LinkedIn | 3,000, folds after about 210 | At the end | `share-offsite/?url=` (link only → paste the text) | Two-line hook, 600-1,300 characters |
-| Facebook | Loose | Preview card | `sharer.php?u=` (link only) | 2-4 short paragraphs |
-| Bluesky | 300 graphemes, link included (counted short, as the composer shows it) | Added after a blank line | `bsky.app/intent/compose?text=` | Short |
+| Threads | 500 per post (emoji count as their UTF-8 bytes), one topic tag | A thread: end of the last post. One post: attached by the share window | Text and link (a thread: post 1 only, no link) | A thread of 3-5 posts, link at the end |
+| X | Weighted 280 (Korean 2, link 23) → about 128 Korean or 250 English characters with the link | Attached by the share window | Text and link | One hook line + link |
+| LinkedIn | 3,000, folds after about 210 | At the end | Link only → paste the text | Two-line hook, 600-1,300 characters |
+| Facebook | Loose | Preview card | Link only | 2-4 short paragraphs |
+| Bluesky | 300 graphemes, link included (counted short, as the composer shows it) | Added after a blank line | Text and link | Short |
 | KakaoTalk | About 4 lines | At the end | None → copy | 3-4 polite lines + link |
-| Band | Loose | Added on a new line | `band.us/plugin/share?body=&route=` | Like KakaoTalk, a little longer |
-| Naver Blog | - | At the end | `share.naver.com/web/shareView?url=&title=` (link and title only) | **Summary + link only** - copying the whole post makes a duplicate and both rank down |
+| Band | Loose | Added on a new line | Text and link | Like KakaoTalk, a little longer |
+| Naver Blog | - | At the end | Link and title only | **Summary + link only** - copying the whole post makes a duplicate and both rank down |
 | Instagram | Caption 2,200, first ~125 visible, at most 5 hashtags | Not clickable → "프로필 링크" ("link in bio") | None → copy, plus a card image | 1080×1350 card + caption |
 
 How each one is posted:
@@ -47,7 +47,7 @@ link separately where it matters, including at the end of a thread's last post.
   write gets about 255 weighted - roughly 120-128 Korean characters with a few spaces
   and numbers, or about 250 characters of English.
 - **Bluesky:** 300 graphemes including the blank line and the link. The link counts
-  only as the short form the composer shows (`tilnote.io/pages/6a…`, about 26), not its
+  only as the short form the composer shows (the site name and the start of the path, about 26), not its
   full length, so the text gets about 270 - keep it under about 260.
 - **LinkedIn:** 3,000; the first ~210 show before "더 보기" ("see more").
 - **Instagram:** 2,200; ~125 show before "더 보기" ("more"); 5 hashtags at most.

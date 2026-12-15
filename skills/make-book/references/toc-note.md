@@ -26,7 +26,7 @@ Title: `"<책 제목>" 목차`. Tags: the book's tag and `tilnote-book-toc` (kee
 whenever you change the note). `aiGenerated: true`.
 
 ```markdown
-- 책: https://tilnote.io/users/books/6b0000000000000000000001
+- 책: <책 url>
 - 이 책을 다 읽으면: 내 앱을 쿠버네티스에 올리고, 고장 났을 때 어디를 봐야 할지 알 수 있어요.
 - 누구를 위한 책: 도커로 컨테이너는 띄워 봤지만 쿠버네티스는 처음인 개발자
 - 분량: 10장, 장마다 10분 안팎 (3,000~5,000자)
@@ -44,7 +44,7 @@ whenever you change the note). `aiGenerated: true`.
 - 한 줄: 서버가 늘 때 생기는 문제에서 출발
 - 읽고 나면: 서버가 늘 때 컨테이너만으로는 무엇이 힘든지 설명할 수 있어요.
 - 다룰 것: 컨테이너 여러 개를 손으로 관리하면 생기는 일 / 오케스트레이션이 대신 해 주는 것 / 쿠버네티스 말고 다른 선택지
-- 바탕이 될 내 노트: [도커 컴포즈 정리](https://tilnote.io/home?pages=…)
+- 바탕이 될 내 노트: [도커 컴포즈 정리](<url>)
 
 ### 2장. 내 컴퓨터에 클러스터 띄우기
 
@@ -61,7 +61,7 @@ whenever you change the note). `aiGenerated: true`.
 
 ## 목차를 짤 때 본 자료
 
-- [Learn Kubernetes Basics - Kubernetes](https://kubernetes.io/…) — 공식 학습 순서
+- [Learn Kubernetes Basics - Kubernetes](<URL>) — 공식 학습 순서
 ```
 
 - `책:` is the `url` that `create_book` returned.
@@ -126,7 +126,7 @@ Docker'" in the AI app where you made this book (the one connected to Tilnote)."
 | State | Line | In English |
 |---|---|---|
 | Not written | `- 상태: ⬜ 아직 안 씀` | `- Status: ⬜ not written yet` |
-| Written, in the book | `- 상태: ✅ 2026-10-31 · [읽기](https://tilnote.io/home?pages=…)` | `- Status: ✅ 2026-10-31 · [Read](…)` |
+| Written, in the book | `- 상태: ✅ 2026-10-31 · [읽기](<url>)` | `- Status: ✅ 2026-10-31 · [Read](…)` |
 
 The date is the day it was written, in the user's local time (Korean time for a
 Korean user). A written chapter keeps its date and link when it moves or is renamed.
@@ -139,7 +139,7 @@ section, between 지금까지 나온 용어 and 목차를 짤 때 본 자료, th
 ```markdown
 ## 뺀 장
 
-- "스테이징 영역은 왜 있을까" — 2026-11-02 뺌 · [읽기](https://tilnote.io/home?pages=…)
+- "스테이징 영역은 왜 있을까" — 2026-11-02 뺌 · [읽기](<url>)
 ```
 
 Leave out `· [읽기](…)` for a chapter that was never written. Then renumber the chapters
